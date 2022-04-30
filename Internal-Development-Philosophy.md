@@ -7,7 +7,17 @@ The Mod SDK will be referenced in both projects, the modder's project and the ga
 
 ![image](https://user-images.githubusercontent.com/87924822/166086182-5c5b1e9e-1b33-4592-b541-0adb2dcdc99d.png)
 
-## InternalMonoBehaviour
+# InternalMonoBehaviour
 If we want to interact with our "data components" we have to create an `InternalMonoBehaviour`. This will automatically generate the reflection code to link up with another component, this happens on scene load from the ModManager component that gets added into a global scene when the game launches.
 
 If you want to access the the "data component" the public variable `m_exposed` will suffice.
+
+# Syncing Editor Data
+## Asset Labels
+You will have to edit the SDK and go to the `ModTool.cs` and find the field `global_asset_labels` and add the strings of labels you want.
+
+Note: This may change later in the future, just need to find the best way to embed this into the dll.
+## Physics Layers
+Not implemented at the moment.
+## Tags
+Not implemented at the moment.
