@@ -12,6 +12,8 @@ If we want to interact with our "data components" we have to create an `Internal
 
 If you want to access the the "data component" the public variable `m_exposed` will suffice.
 
+Note: All data must be serializable, if you want it to be transferred between the mod to the game.
+
 # Syncing Editor Data
 ## Asset Labels
 You will have to edit the SDK and go to the `ModTool.cs` and find the field `global_asset_labels` and add the strings of labels you want.
