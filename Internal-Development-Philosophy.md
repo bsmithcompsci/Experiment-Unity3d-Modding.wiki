@@ -1,0 +1,12 @@
+When developing with modding at mind, it will be important to re-think about how we approach normal problems.
+
+Typically the notion would be creating monobehaviours at the game level and hoping that the modders can access it... well, we can.. but we shouldn't do that. Instead we can put "placeholder" or "data components" onto the game object. This allows us to share accurate monobehaviours, without giving our source code to the modder and additionally giving them the full capabilities of the game.
+
+The layout looks like this:
+The Mod SDK will be referenced in both projects, the modder's project and the game that you are making.
+![image](https://user-images.githubusercontent.com/87924822/166086182-5c5b1e9e-1b33-4592-b541-0adb2dcdc99d.png)
+
+## InternalMonoBehaviour
+If we want to interact with our "data components" we have to create an `InternalMonoBehaviour`. This will automatically generate the reflection code to link up with another component, this happens on scene load from the ModManager component that gets added into a global scene when the game launches.
+
+If you want to access the the "data component" the public variable `m_exposed` will suffice.
