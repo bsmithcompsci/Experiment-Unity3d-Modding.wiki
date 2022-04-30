@@ -16,10 +16,12 @@ Note: All data must be serializable, if you want it to be transferred between th
 
 # Syncing Editor Data
 ## Asset Labels
-You will have to edit the SDK and go to the `ModTool.cs` and find the field `global_asset_labels` and add the strings of labels you want.
+You will have to edit the SDK and go to the `ModUserSettings.cs` file found in the ModSDK target and add/remove/modify any enum flag in `ModAssetLabels`.
 
-Note: This may change later in the future, just need to find the best way to embed this into the dll.
 ## Physics Layers
-Not implemented at the moment.
+You will have to edit the SDK and go to the `ModUserSettings.cs` file found in the ModSDK target and add/remove/modify any enum flag in `ModPhysicsLayers`.
+
+This will automatically update the user's physics layers when they open the modtool sdk editor for the first time. Additionally, keep in mind that the maximum physics layers there can be at anytime is 32, while the first 5 are reserved to Unity. 
+
 ## Tags
-Not implemented at the moment.
+You will have to edit the SDK and go to the `ModUserSettings.cs` file found in the ModSDK target and add/remove/modify any enum flag in `ModObjectTags`.
