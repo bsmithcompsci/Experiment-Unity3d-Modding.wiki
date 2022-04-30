@@ -4,6 +4,7 @@ Typically the notion would be creating monobehaviours at the game level and hopi
 
 The layout looks like this:
 The Mod SDK will be referenced in both projects, the modder's project and the game that you are making.
+
 ![image](https://user-images.githubusercontent.com/87924822/166086182-5c5b1e9e-1b33-4592-b541-0adb2dcdc99d.png)
 
 ## InternalMonoBehaviour
