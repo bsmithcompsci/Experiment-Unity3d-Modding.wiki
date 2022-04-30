@@ -14,7 +14,38 @@ If you want to access the the "data component" the public variable `m_exposed` w
 
 Note: All data must be serializable, if you want it to be transferred between the mod to the game.
 
+Example:
+Public Monobehaviour given to the modder
+```csharp
+public class AddressableObjectSpawner : MonoBehaviour
+{
+        public bool destructAfterCreation = true;
+        public AssetReferenceGameObject ObjectAddress;
+}
+```
+Internal Monobehaviour that gets attached at runtime
+```csharp
+[RequireComponent(typeof(AddressableObjectSpawner))]
+public class InternalAddresableObjectSpawner : InternalMonoBehaviour<AddressableObjectSpawner>
+{
+    public override void Init()
+    {
+        if (m_exposed.ObjectAddress != null)
+        {
+            //Spawn();
+            return;
+        }
+
+        // If the object address is not loaded yet, lets start loading it.
+        //m_exposed.ObjectAddress.LoadAssetAsync<GameObject>().Completed += InternalAddresableObjectSpawner_Completed;
+    }
+}
+```
+
 # Syncing Editor Data
+
+![image](https://user-images.githubusercontent.com/87924822/166091235-eefb3373-482b-49c3-b887-1a792d7ff123.png)
+
 ## Asset Labels
 You will have to edit the SDK and go to the `ModUserSettings.cs` file found in the ModSDK target and add/remove/modify any enum flag in `ModAssetLabels`.
 
