@@ -18,6 +18,6 @@ Then once the modder has completed their modifications and additions, they will 
 Finally they will have to locate the assets that they have created in the `Window > Asset Management > Addressables > Groups`, they will have to create a group that will represent the mod; and place all the assets within that group.
 Note: The user doesn't need to simplify the asset entries in the groups, this is done at build time.
 
-Once the modder is ready to build/publish their mod, they can click `build locally` or `build & upload`. Note, `build & upload` may not be available for all projects. After that the modder may drag and drop the assets from their `Assets/Exported` folder, and put it into the locally install game's location `Game/Game_Data/Resources/Mods`.
+Once the modder is ready to build/publish their mod, they can click `build locally` or `build & upload` within the ModSDK Tool, found in `ModSDK` menu tab. Note, `build & upload` may not be available for all projects. After that the modder may drag and drop the assets from their `Assets/Exported` folder, and put it into the locally install game's location `Game/Game_Data/Resources/Mods`.
 
 Profit, the modder is done.
